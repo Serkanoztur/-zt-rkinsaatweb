@@ -1,0 +1,39 @@
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.about-hero {
+    height: 100vh; /* tam ekran */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(226, 217, 211);
+    text-align: center;
+    color: rgb(49, 41, 25);
+   
+}
+.about-container h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: rgb(75, 44, 22);
+    font-family:'Courier New', Courier, monospace;
+
+    ;
+}
+
+.about-container p {
+    font-size: 24px;
+    font-family: poppins, sans-serif;
+    color: #070505;
+    width:auto;
+    padding: 0 auto;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+.about-container {
+    max-width: 800px;
+    padding: 20px;
+    margin: 0 auto;
+}
